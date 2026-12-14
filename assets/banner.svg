@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Bey0nd · 个人实验室</title>
+  <desc id="desc">深色背景与青绿色像素积木。从好奇出发，把想法一点点做出来。Python、AI Agent、自动化与 Minecraft。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0c1424"/><stop offset="1" stop-color="#102a32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#61ead0"/><stop offset="1" stop-color="#8cbcff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a0c9d9" stroke-opacity=".055"/>
+    </pattern>
+    <g id="cube">
+      <path d="M0 0 42-24 84 0 42 24Z" fill="#69e6c4"/>
+      <path d="M0 0 42 24V72L0 48Z" fill="#237b79"/>
+      <path d="M42 24 84 0V48L42 72Z" fill="#3eb5a0"/>
+      <path d="M0 0 42 24 84 0M42 24V72" fill="none" stroke="#b2ffe5" stroke-opacity=".26"/>
+    </g>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <path d="M24 0H1176" stroke="url(#accent)" stroke-width="4"/>
+  <g font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif">
+    <circle cx="58" cy="55" r="5" fill="#67e8c7"/>
+    <text x="74" y="60" font-size="14" font-weight="600" fill="#8caebd" letter-spacing="3">BEY0ND / PERSONAL LAB</text>
+    <text x="54" y="158" font-size="80" font-weight="750" letter-spacing="-3" fill="#f2f8fd">Bey<tspan fill="url(#accent)">0</tspan>nd<tspan fill="#67e8c7">.</tspan></text>
+    <text x="58" y="207" font-size="25" font-weight="500" fill="#cee0eb">从好奇出发，把想法一点点做出来。</text>
+    <g font-size="14" font-weight="600" text-anchor="middle">
+      <rect x="58" y="246" width="96" height="32" rx="16" fill="#173c47" stroke="#2a646a"/>
+      <text x="106" y="267" fill="#8cf0d4">PYTHON</text>
+      <rect x="164" y="246" width="122" height="32" rx="16" fill="#1a2e49" stroke="#33547a"/>
+      <text x="225" y="267" fill="#a3c8ff">AI AGENTS</text>
+      <rect x="296" y="246" width="142" height="32" rx="16" fill="#173c47" stroke="#2a646a"/>
+      <text x="367" y="267" fill="#8cf0d4">AUTOMATION</text>
+      <rect x="448" y="246" width="136" height="32" rx="16" fill="#2b3440" stroke="#4b5261"/>
+      <text x="516" y="267" fill="#e3dccb">MINECRAFT</text>
+    </g>
+    <text x="58" y="323" font-size="12" letter-spacing="2" fill="#7896a7">LEARN. BUILD. PLAY. REPEAT.</text>
+  </g>
+  <g fill="none" stroke="#4db7b0" stroke-opacity=".24">
+    <path d="M736 272 942 154 1148 272 942 390Z"/>
+    <path d="M778 248 984 366M820 224 1026 342M862 200 1068 318M904 176 1110 294"/>
+    <path d="M778 296 984 178M820 320 1026 202M862 344 1068 226M904 368 1110 250"/>
+  </g>
+  <g>
+    <use href="#cube" x="864" y="197"/>
+    <use href="#cube" x="948" y="197" opacity=".9"/>
+    <use href="#cube" x="906" y="173"/>
+    <use href="#cube" x="906" y="101"/>
+    <use href="#cube" x="822" y="221" opacity=".65"/>
+    <use href="#cube" x="990" y="245" opacity=".55"/>
+  </g>
+  <g fill="#8bc9ff">
+    <rect x="823" y="117" width="8" height="8" rx="1" opacity=".8"/>
+    <rect x="1049" y="141" width="12" height="12" rx="2" opacity=".6"/>
+    <rect x="1001" y="69" width="6" height="6" rx="1" opacity=".8"/>
+  </g>
+  <path d="M1083 205h16m-8-8v16M797 175h12m-6-6v12" stroke="#8ce5d7" stroke-width="2" opacity=".6"/>
+</svg>
