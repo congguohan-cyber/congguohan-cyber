@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/congguohan-cyber/New-Simukraft-Fabric">Minecraft · 模拟大都市</a>
+  <a href="https://github.com/Bey0nd/">666</a>
   &nbsp; / &nbsp;
-  <a href="https://github.com/congguohan-cyber/ManorLords-RegionMerge">领主庄园 · RegionMerge Fork</a>
 </p>
